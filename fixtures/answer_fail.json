@@ -1,0 +1,9 @@
+{
+  "question": "When do bids close for tender TN-2026-118 and what is the estimated value?",
+  "answer": "Bids close on 28 January 2027 and the estimated project value is 340 crore across 900 km.",
+  "sources": [],
+  "evidence": [
+    {"source_id": "doc-1", "span": "Bids close in late January 2027."},
+    {"source_id": "doc-3", "span": "The estimated project value is 340 crore."}
+  ]
+}
